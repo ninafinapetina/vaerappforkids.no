@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vær-app for Kids – personvern og støtte</title>
+<meta name="description" content="Personvernerklæring og kontakt for appen Vær-app for Kids.">
+<style>
+  /* Enkel lesespalte i appens himmelblå farger. Ingen eksterne skrifter eller skript. */
+  :root {
+    --bg: #eaf5ff; --card: #ffffff; --ink: #16245a; --soft: #4a5a86; --accent: #1477df; --line: #cfe3f7; --ok: #1f7a3a; --okbg: #e3f5e8;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e1a30; --card: #16243f; --ink: #e6eefc; --soft: #a7b8d8; --accent: #7cb8ff; --line: #26385c; --ok: #7fd89a; --okbg: #183526; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 32px 56px;
+  }
+  main { max-width: 640px; margin: 0 auto; display: grid; gap: 20px; }
+  header { display: grid; gap: 4px; }
+  .app { font-weight: 800; color: var(--accent); letter-spacing: .04em; text-transform: uppercase; font-size: .8rem; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0; text-wrap: balance; }
+  h2 { font-size: 1.2rem; margin: 0 0 6px; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2em; display: grid; gap: 6px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; gap: 10px; }
+  .summary { background: var(--okbg); border-color: transparent; }
+  .summary strong { color: var(--ok); }
+  .muted { color: var(--soft); font-size: .92rem; }
+  .mail { font-weight: 800; color: var(--accent); word-break: break-all; user-select: all; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 800; }
+  .wrap { overflow-x: auto; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 8px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="app">Vær-app for Kids</span>
+    <h1>Personvern og støtte</h1>
+    <p class="muted">Sist oppdatert 29. november 2026 · <a href="#english">In English</a></p>
+  </header>
+
+  <section class="summary">
+    <p><strong>Kort sagt:</strong> Vær-app for Kids samler ikke inn noen opplysninger om deg eller barnet ditt. Appen har ingen konto, ingen reklame og ingen sporing, og den bruker ikke posisjonen til telefonen. Kjøp i appen går gjennom Apple – vi får ingen betalingsopplysninger.</p>
+  </section>
+
+  <section>
+    <h2>Hva appen lagrer</h2>
+    <p>Disse valgene lagres bare på din egen telefon, slik at appen husker dem neste gang: favorittstedet, om appen viser jente eller gutt, språk (norsk eller engelsk), enheter (°C/°F og m/s/mph), om teksten i snakkeboblen skal vises med en gang, om barnet blir fort kaldt, og klokkeslettet for morgenvarselet. Appen husker også morgendagens varslede nedbør for stedet i noen dager (for å vite om bakken er våt eller har snø). I iPhone-appen hentes været for favorittstedet også i bakgrunnen cirka én gang i døgnet (kan slås av under Innstillinger → Generelt → Oppdatering i bakgrunnen); da sendes de samme koordinatene til MET som når appen er åpen. Favorittstedet og været for det lagres også i et felles område på telefonen som bare appen og widgeten bruker. Ingenting av dette sendes til oss eller noen andre. Sletter du appen, forsvinner det.</p>
+  </section>
+
+  <section>
+    <h2>Hvem appen henter data fra</h2>
+    <p>For å vise været må appen spørre to offentlige norske tjenester. Det eneste som sendes, er stedet du ser på eller søker etter, ikke hvem du er. Widgeten på hjemskjermen henter også været for favorittstedet fra MET.</p>
+    <div class="wrap">
+      <table>
+        <tr><th>Tjeneste</th><th>Hva som sendes</th><th>Hvorfor</th></tr>
+        <tr><td>Meteorologisk institutt (api.met.no)</td><td>Koordinatene til stedet du ser på (og til favorittstedet, for widgeten)</td><td>Værvarsel, radar og farevarsler</td></tr>
+        <tr><td>Kartverket (Geonorge)</td><td>Teksten du skriver i søkefeltet</td><td>Finne stedet du søker etter</td></tr>
+      </table>
+    </div>
+    <p class="muted">Som ved alle forespørsler på internett ser disse tjenestene telefonens IP-adresse når appen henter data. Vi har ikke tilgang til dette. Les mer hos <a href="https://www.met.no" rel="noopener">MET</a> og <a href="https://www.kartverket.no" rel="noopener">Kartverket</a>.</p>
+  </section>
+
+  <section>
+    <h2>Morgenvarsel</h2>
+    <p>Slår du på morgenvarselet, planlegges meldingene på telefonen. Klesrådet regnes ut i appen, og ingenting sendes til oss eller andre. Du kan slå det av i appen eller i Innstillinger på telefonen.</p>
+  </section>
+
+  <section>
+    <h2>Kjøp i appen</h2>
+    <p>Kjøp i appen betales gjennom Apple og App Store. Apple tar seg av betalingen, og vi får ikke betalingsopplysninger, navn eller e-postadresse. Vil du hindre at barnet kjøper noe, kan du bruke Skjermtid og «Spør om å kjøpe» på telefonen.</p>
+  </section>
+
+  <section>
+    <h2>Barn</h2>
+    <p>Appen er laget for barn. Den ber ikke om navn, alder, bilder, posisjon eller andre personopplysninger, og den inneholder ingen reklame eller lenker ut av appen.</p>
+  </section>
+
+  <section>
+    <h2>Endringer</h2>
+    <p>Hvis appen endres slik at dette ikke lenger stemmer, oppdaterer vi denne siden før endringen kommer i App Store.</p>
+  </section>
+
+  <section id="stotte">
+    <h2>Støtte og kontakt</h2>
+    <p>Har du spørsmål, har du funnet en feil, eller har du forslag til appen? Send en e-post til</p>
+    <p class="mail">DIN-EPOST@eksempel.no</p>
+    <p class="muted">Værdata: Meteorologisk institutt (MET Norway), lisens CC BY 4.0. Kart og stedsnavn: Kartverket (CC BY 4.0), GeoNames (CC BY 4.0) og Natural Earth.</p>
+  </section>
+
+  <hr>
+
+  <section lang="en" id="english">
+    <h2>In English</h2>
+    <p><strong>Vær-app for Kids does not collect any personal data.</strong> There are no accounts, ads or tracking, and the app does not use your location. Your settings (favourite place, girl or boy, language, units (°C/°F, m/s/mph), whether the speech bubble text is shown right away, whether your child gets cold easily, morning notification time) and a few days of forecast precipitation for the place are stored only on your device. The iPhone app also fetches the weather for your favourite place in the background about once a day (you can turn this off in Settings → General → Background App Refresh); it sends the same coordinates to MET as when the app is open. To show the weather, the app and its home screen widget send the coordinates of the place to the Norwegian Meteorological Institute (api.met.no), and search text to the Norwegian Mapping Authority (Geonorge). No information about who you are is sent. Morning notifications are scheduled on the device. In-app purchases are handled by Apple; we receive no payment or personal information.</p>
+    <p>Support: <span class="mail">DIN-EPOST@eksempel.no</span></p>
+  </section>
+</main>
+</body>
+</html>
